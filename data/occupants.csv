@@ -1,5 +1,5 @@
 "lot_id","position","name","status","veteran","former_name","birth_date","death_date","notes"
-"CYA1-L1",,"Watson H. Thurston","Occupant","Yes",,"11/25/1914","08/01/1963",
+"CYA1-L1",,"Watson H. Thurston ","Occupant","Yes",,"11/25/1914","08/01/1963",
 "CYA1-L2",,"Sue Thurston","Occupant",,,"09/28/1920","02/02/2001",
 "CYA1-L3",,"James Watson Thurston","Occupant",,,"01/03/1947","08/17/1986",
 "CYA1-L4",,"Cynthia Thurston","Memorial",,,"06/17/1953","03/06/2019",
@@ -421,7 +421,7 @@
 "NYG2-L3",,"Vernie E. Green","Occupant",,,"03/10/1897","07/07/1980",
 "NYG2-L4",,"Charlotte E. Bailey","Occupant",,,"xx/14/1932","04/14/2011",
 "NYG2-L5",,"William F. Bailey","Occupant","Yes",,"01/16/1932","08/12/1984",
-"NYG4-L1",,"Edna O. Rideout","Occupant",,,"1902","1964",
+"NYG3-L5",,"Edna O. Rideout","Occupant",,,"1902","1964",
 "NYG4-L1",,"Joanne Y. Harris","Memorial",,"Alley","9/4/1936","2/11/2021",
 "NYG4-L2",,"Natalie","Occupant",,,,,"Probably a place marker stone. Natalie P. Harris gravestone is due east in NYH3."
 "NYG4-L3",,"William H. Hall","Occupant","Yes",,"11/18/1864","10/25/1939",
@@ -829,7 +829,8 @@
 "UTA12-L4",,"Edna A. Shea","Occupant",,,"1910","1958",
 "UTA13-L1",,"Nellie Johnson","Occupant",,"Harper","4/20/1908","8/2/2001",
 "UTA13-L2",,"Charles F. Johnson","Occupant",,,"3/15/1906","5/24/1992",
-"UTA13-L3",,"Charles W. Gilliam, Jr.","Cremation",,,"7/13/1924","7/28/2014",
+"UTA13-L3","1","Charles W. Gilliam, Jr.","Cremation",,,"7/13/1924","7/28/2014",
+"UTA13-L3","2","Rebecca J. Gilliam","Reserved",,,,,
 "UTA13-L4",,"Earl L. Neal","Occupant",,,"6/5/1905","6/2/1968",
 "UTA13-L5",,"Doris E. Neal","Occupant",,,"8/15/1912","12/29/1993",
 "UTA14-L1",,"Chester Simmons","Memorial",,,"1923","2006",
@@ -891,6 +892,7 @@
 "UTA26-L2",,"Emilie H. Baker","Occupant",,,"1939","1969",
 "UTA26-L3",,"Cecily Coughlan","Occupant",,"Baker","1936","1991",
 "UTA26-L4",,"Cecily Carlisle Coughlan","Occupant",,,"1964","2007",
+"UTA26-L5",,"Peter R. Coughlan","Memorial","Yes",,"7/19/1931","10/13/2025",
 "UTA3-L1",,"Nathile Bryson","Occupant",,,"6/6/1917","12/30/1987",
 "UTA3-L2",,"Clark Bryson","Occupant","Yes",,"8/24/1895","10/3/1972",
 "UTA4-L1",,"Joseph A. Curran","Occupant",,,"1884","1952",
